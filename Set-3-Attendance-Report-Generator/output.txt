@@ -1,0 +1,19 @@
+TRAINING ATTENDANCE REPORT
+====================================================================
+  Learner    Learner name       Sessions   Present   Attendance
+--------------------------------------------------------------------
+    L101     Asha                      2         2       100.0%
+    L102     Bharat                    2         1        50.0%
+    L103     Charan                    2         1        50.0%
+--------------------------------------------------------------------
+Valid lines: 6 | Malformed lines: 3
+
+MALFORMED INPUTS
+Line 7: learner ID must look like L101 -> L10X|Wrong ID|2026-12-02|P
+Line 8: expected 4 fields separated by | -> L104|Missing field
+Line 9: date must use YYYY-MM-DD -> L101|Asha|not-a-date|P
+
+DICTIONARY KEY CHECK
+Learner keys: 3 | Course keys: 2
+Learner ID L101 valid: True
+Frozen record update: FrozenInstanceError
