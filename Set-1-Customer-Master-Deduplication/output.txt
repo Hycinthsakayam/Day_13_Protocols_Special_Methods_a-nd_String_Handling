@@ -1,0 +1,26 @@
+CUSTOMER MASTER CLEANUP
+Records received : 4
+Unique customers : 3
+- Asha <asha@example.com> | phone: ******3210
+- Bala <bala@example.com> | phone: ******6780
+- Charan <charan@example.com> | phone: ******6655
+
+SPECIAL METHOD CHECK
+Duplicate objects equal: True
+Duplicate hashes equal: True
+Unique set size: 3
+String form: Asha <asha@example.com>
+Cleaned name: Asha
+Valid email: True
+
+RECORD TYPE COMPARISON
+Dataclass: CustomerRecord(name='Asha', email='asha@example.com', phone='9876543210')
+NamedTuple: CustomerTuple(name='Asha', email='asha@example.com', phone='9876543210')
+Both immutable: frozen dataclass and NamedTuple
+Approx. shallow size (bytes): 48 and 64
+Frozen dataclass update: FrozenInstanceError
+NamedTuple update: AttributeError
+
+NOTIFICATIONS
+Email sent: Your customer record is ready
+SMS sent: Your customer record is ready
