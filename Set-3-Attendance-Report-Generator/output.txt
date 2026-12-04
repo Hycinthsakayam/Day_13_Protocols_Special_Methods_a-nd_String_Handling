@@ -16,4 +16,5 @@ Line 9: date must use YYYY-MM-DD -> L101|Asha|not-a-date|P
 DICTIONARY KEY CHECK
 Learner keys: 3 | Course keys: 2
 Learner ID L101 valid: True
+Frozen attendance record: AttendanceRecord(learner_id='L101', course_code='PY101', attended=2, total=2, session_date=datetime.date(2026, 12, 2))
 Frozen record update: FrozenInstanceError
