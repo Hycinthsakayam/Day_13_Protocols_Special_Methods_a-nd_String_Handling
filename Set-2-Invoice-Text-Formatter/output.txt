@@ -1,0 +1,30 @@
+STRING BUILD TIMING (1,000 LINES)
++= loop : timing varies on each run
+join()  : timing varies on each run
+Same line count: True
+
+FORMATTED INVOICE
+INVOICE INV-2026-041
+Customer: Northwind Traders
+----------------------------------------------------------------
+Item                      Qty   Unit price     Line total
+----------------------------------------------------------------
+Cloud subscription          3     1,250.00       3,750.00
+Support package             1     2,800.00       2,800.00
+Data migration              2     1,750.00       3,500.00
+----------------------------------------------------------------
+                                        Subtotal ₹10,050.00
+                                       GST (18%) ₹1,809.00
+                                      Amount due ₹11,859.00
+
+DUNDER METHOD CHECK
+str(invoice): Invoice INV-2026-041 for Northwind Traders
+str(line): Cloud subscription: 3 x ₹1,250.00
+
+PRINTABLE PROTOCOL
+NOTE: Payment due within 15 days
+Receipt R-100: ₹900.00 received
+
+TYPING.FINAL
+TAX_RATE: 0.18
+TAX_RATE is annotated Final; a type checker flags reassignment.
